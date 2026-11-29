@@ -21,8 +21,9 @@ a { color: inherit; text-decoration: none; }
 .site-header { position: sticky; top: 0px; z-index: 20; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 16px 4vw; margin: 14px 3vw 0px; border-radius: 18px; background: linear-gradient(rgba(18, 26, 38, 0.66), rgba(12, 18, 28, 0.38)); border-color: var(--stroke-soft); }
 .site-header::before { content: ""; position: absolute; inset: 0px; border-radius: inherit; pointer-events: none; background: linear-gradient(rgba(255, 255, 255, 0.18), transparent 60%); }
 .brand { position: relative; display: inline-flex; align-items: center; gap: 10px; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-weight: 800; letter-spacing: -0.04em; font-size: 15px; white-space: nowrap; }
-.brand-logo { width: 64px; height: 64px; object-fit: contain; object-position: center center; background: none; border: 0px; border-radius: 0px; box-shadow: none; }
-.brand span { color: var(--accent); margin: 0px 4px; }
+.brand-logo { width: 70px; height: 70px; object-fit: contain; object-position: center center; background: none; border: 0px; border-radius: 0px; box-shadow: none; }
+.brand-text { color: rgb(255, 255, 255); margin: 0px; }
+.brand-text .adv { color: var(--accent); margin: 0px; }
 .nav { position: relative; display: flex; gap: 26px; font-size: 13px; color: var(--muted); }
 .nav a:hover { color: var(--accent); }
 .menu-btn { position: relative; display: none; background: rgba(255, 255, 255, 0.09); color: var(--text); border: 1px solid var(--stroke); border-radius: 10px; padding: 8px 12px; font: 700 12px ui-monospace, monospace; backdrop-filter: blur(16px); cursor: pointer; }
