@@ -92,16 +92,14 @@ footer > * { position: relative; z-index: 1; }
 @media (max-width: 900px) {
   .grid.four { grid-template-columns: repeat(2, 1fr); }
   .grid.three { grid-template-columns: 1fr; }
-  .nav { display: none; position: absolute; top: calc(100% + 8px); left: 3vw; right: 3vw; flex-direction: column; gap: 0px; padding: 0px 5vw; background: rgba(12, 18, 28, 0.72); backdrop-filter: blur(28px) saturate(180%); border: 1px solid var(--stroke); border-radius: 18px; }
-  .nav.open { display: flex; }
-  .nav a { padding: 14px 0px; border-bottom: 1px solid var(--stroke-soft); }
-  .menu-btn { display: block; }
+  .nav { gap: 16px; font-size: 12px; }
 }
 @media (max-width: 560px) {
   .grid.four { grid-template-columns: 1fr; }
   .hero { padding-top: 8vh; }
   .section, .hero, footer { margin-left: 2vw; margin-right: 2vw; padding-left: 6vw; padding-right: 6vw; }
-  .brand-text { font-size: 11px; }
+  .brand-text { font-size: 10px; }
+  .nav { gap: 9px; font-size: 10px; }
 }
 @media (prefers-reduced-motion: reduce) {
   body::before, body::after, main::before { animation: auto ease 0s 1 normal none running none; }
